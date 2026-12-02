@@ -1,0 +1,30 @@
+---
+title: "The water cycle"
+format: revealjs
+---
+
+## Evaporation {data-video-part="01"}
+
+Liquid water absorbs heat.
+
+::: {.fragment}
+Some of the water becomes vapor.
+:::
+
+:::: {.notes}
+::: {.narration data-fragment="-1"}
+Start with liquid water. It absorbs heat from its surroundings.
+:::
+
+::: {.narration data-fragment="0" data-pause-after="1"}
+Some of the water becomes vapor and mixes with the air.
+:::
+::::
+
+## Condensation {data-video-part="02"}
+
+Cooling water vapor forms droplets.
+
+::: {.notes}
+When moist air cools, some of its water vapor condenses into small droplets.
+:::

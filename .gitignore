@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.quarto/
+.ruff_cache/
+build/
+dist/
+/examples/smoke.html
+/examples/smoke_files/
